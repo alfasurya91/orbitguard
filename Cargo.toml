@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["contracts/orbitguard"]
+members = ["contracts/drainlock"]
 
 [profile.release]
 opt-level = "z"
